@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RideSA — Privacy Policy &amp; POPIA Notice</title>
+  <style>
+    :root {
+      --emerald: #00875a;
+      --emerald-deep: #00553a;
+      --emerald-soft: #e6f4ee;
+      --gold: #e08b00;
+      --gold-bright: #ffc42e;
+      --bg: #f4f9f6;
+      --surface: #ffffff;
+      --text: #10211a;
+      --muted: #4b6157;
+      --border: #d7e5de;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, var(--emerald-deep), var(--emerald));
+      color: #ffffff;
+      padding: 40px 20px 36px;
+      text-align: center;
+      border-bottom: 4px solid var(--gold-bright);
+    }
+    header h1 {
+      margin: 0 0 8px;
+      font-size: 2rem;
+      letter-spacing: -0.02em;
+    }
+    header p {
+      margin: 0 auto;
+      max-width: 680px;
+      opacity: 0.92;
+      font-size: 0.98rem;
+    }
+    .badge {
+      display: inline-block;
+      margin-bottom: 12px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: rgba(255, 196, 46, 0.2);
+      border: 1px solid rgba(255, 196, 46, 0.65);
+      color: var(--gold-bright);
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    main {
+      max-width: 760px;
+      margin: 28px auto 56px;
+      padding: 0 18px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+      box-shadow: 0 2px 10px rgba(0, 45, 30, 0.04);
+    }
+    .card h2 {
+      margin: 0 0 8px;
+      font-size: 1.12rem;
+      color: var(--emerald-deep);
+    }
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+    .card p + p { margin-top: 10px; }
+    a {
+      color: var(--emerald);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    .nav-links {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-top: 18px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 10px;
+      background: var(--emerald-soft);
+      color: var(--emerald-deep);
+      font-weight: 700;
+      font-size: 0.92rem;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      padding: 12px 18px 36px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="badge">POPIA Compliant &bull; Google Play Policy</div>
+    <h1>RideSA Privacy Policy</h1>
+    <p>Effective 26 December 2026 &bull; Updated 28 December 2026<br />Compliant with South Africa&rsquo;s Protection of Personal Information Act (POPIA, Act 4 of 2013)</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>1. Account &amp; Identity Information</h2>
+      <p>RideSA uses Google Sign-In to authenticate riders and drivers securely. We store your display name, email address, phone number (if provided), chosen role (Driver or Rider), and preferred South African city so we can operate your account and match trips.</p>
+    </section>
+
+    <section class="card">
+      <h2>2. Driver Verification &amp; Safety Photos</h2>
+      <p>To protect passengers, drivers upload a clear profile photo along with vehicle details (make, model, year, colour, and registration plate). Each photo is tagged with a SHA-256 integrity hash.</p>
+      <p>Sensitive South African compliance records &mdash; SA ID number, driver&rsquo;s licence, PrDP number, operating permit, roadworthy disc expiry, and insurance policy &mdash; are strictly private to the driver&rsquo;s own account and never shown to riders. Riders only see the driver&rsquo;s name, verified photo, vehicle description, plate number, and live pickup route.</p>
+    </section>
+
+    <section class="card">
+      <h2>3. Precise Location &amp; GPS Data</h2>
+      <p>RideSA requests foreground GPS location only while you are actively using the app to calculate accurate pickup and drop-off routes, estimate arrival times, and show the driver&rsquo;s live approaching position and direction on the rider&rsquo;s map. You can deny or revoke location permission at any time in Android Settings.</p>
+    </section>
+
+    <section class="card">
+      <h2>4. Microphone &amp; RideBot Voice Assistant</h2>
+      <p>Microphone access is optional and only activated when you tap the RideBot voice button or reply hands-free after a driver arrives. Spoken requests are converted to text on your device to help visually impaired and hands-free riders confirm streets, book trips, and send short messages (such as &ldquo;I&rsquo;m on my way&rdquo;) to their assigned driver. RideSA never records background audio.</p>
+    </section>
+
+    <section class="card">
+      <h2>5. Trip Fares, Payment Methods &amp; Commission Ledger</h2>
+      <p>Every completed trip records gross fare, payment method (Card / Ozow EFT or Cash / CashSend), the 9% platform commission, and the 91% driver net amount in South African Rand (ZAR). Hybrid auto-deduction offsets unpaid Cash / CashSend 9% fees against pending Card / EFT driver payouts.</p>
+      <p>RideSA does not store raw bank card numbers or CVV codes on your device or inside the app. Once live split payouts are activated through a licensed South African payment processor (such as Paystack South Africa), payment details are handled directly under PCI-DSS security.</p>
+    </section>
+
+    <section class="card">
+      <h2>6. Security, Permissions &amp; No Ad Selling</h2>
+      <p>All data is transmitted over encrypted HTTPS and protected by strict database security rules and Firebase App Check. RideSA uses Android&rsquo;s zero-permission Photo Picker (no access to your full gallery or files). We never sell, rent, or trade your personal information to marketers or data brokers.</p>
+    </section>
+
+    <section class="card">
+      <h2>7. Your POPIA Rights &amp; Account Deletion</h2>
+      <p>Under South Africa&rsquo;s Protection of Personal Information Act (POPIA), you have the right to access, correct, or request deletion of your personal information, driver credentials, and trip history at any time. To request permanent account and data removal, visit our <a href="delete-account.html">Account Deletion page</a> or email us below.</p>
+    </section>
+
+    <section class="card">
+      <h2>8. Contact &amp; Information Officer</h2>
+      <p>For privacy enquiries, POPIA requests, driver verification questions, or account deletion requests, please contact the RideSA Information Officer:</p>
+      <p><strong>Email:</strong> <a href="mailto:muhammed.tebrahim@gmail.com">muhammed.tebrahim@gmail.com</a><br />
+      <strong>App Package ID:</strong> com.aistudio.ridesa.qwkptb<br />
+      <strong>South Africa Emergency (outside app):</strong> SAPS 10111 &bull; Mobile 112 &bull; Ambulance 10177</p>
+    </section>
+
+    <div class="nav-links">
+      <a class="btn" href="https://www.ridesa.co.za/">Back to RideSA</a>
+      <a class="btn" href="terms.html">Terms &amp; Conditions</a>
+      <a class="btn" href="delete-account.html">Request Account Deletion</a>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 RideSA &bull; South Africa
+  </footer>
+</body>
+</html>
